@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamitas Pub — Lugano</title>
+  <meta name="description" content="Mamitas Pub, Lugano. Birre artigianali, cocktail, buona gente. Dal 2018." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#" class="nav__logo">Mamitas</a>
+    <nav class="nav__links">
+      <a href="#about">Il Pub</a>
+      <a href="#beers">Birre</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Recensioni</a>
+      <a href="#location">Dove siamo</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mob" id="mob">
+    <button class="mob__close" onclick="closeMob()">&#x2715;</button>
+    <a href="#about"    onclick="closeMob()">Il Pub</a>
+    <a href="#beers"    onclick="closeMob()">Birre</a>
+    <a href="#menu"     onclick="closeMob()">Menu</a>
+    <a href="#reviews"  onclick="closeMob()">Recensioni</a>
+    <a href="#location" onclick="closeMob()">Dove siamo</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__noise"></div>
+    <div class="hero__inner">
+      <p class="hero__kicker">Lugano · Est. 2018</p>
+      <h1>Arrivi come<br />visitatore.<br /><em>Esci da amico.</em></h1>
+      <p class="hero__body">Il pub di Lugano dove la birra è buona, la gente è vera e la serata non finisce mai troppo presto.</p>
+      <div class="hero__actions">
+        <a href="#beers" class="btn btn--amber">Le nostre birre</a>
+        <a href="#location" class="btn btn--ghost">Come arrivarci</a>
+      </div>
+    </div>
+    <div class="hero__bottom">
+      <div class="ticker">
+        <div class="ticker__track">
+          <span>Birre artigianali</span><span>✦</span>
+          <span>Cocktail</span><span>✦</span>
+          <span>Vini italiani</span><span>✦</span>
+          <span>Live music</span><span>✦</span>
+          <span>Sport on screen</span><span>✦</span>
+          <span>Terrazza sul lago</span><span>✦</span>
+          <span>Birre artigianali</span><span>✦</span>
+          <span>Cocktail</span><span>✦</span>
+          <span>Vini italiani</span><span>✦</span>
+          <span>Live music</span><span>✦</span>
+          <span>Sport on screen</span><span>✦</span>
+          <span>Terrazza sul lago</span><span>✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__left">
+        <div class="about__stamp">
+          <span>Pub</span>
+          <span>&amp;</span>
+          <span>Bar</span>
+        </div>
+        <div class="about__img-block">
+          <div class="img__main"></div>
+          <div class="img__tag">
+            <span class="tag__num">8</span>
+            <span class="tag__txt">birre alla spina</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__right">
+        <span class="section__label">Chi siamo</span>
+        <h2>Non un bar.<br />Il <em>tuo</em> bar.</h2>
+        <p class="about__lead">Dal 2018 siamo il posto a Lugano dove si viene per rilassarsi davvero. Niente fronzoli — solo birra buona, musica giusta e la sensazione di essere a casa.</p>
+        <p>Abbiamo 8 spine con una rotazione continua di birre artigianali, una selezione di vini italiani e un bancone con tutto quello che ti serve per una serata come si deve.</p>
+        <p>Siamo a due passi dal lago, con una terrazza aperta nella bella stagione. Che tu venga da solo, con gli amici o dopo una partita — trovi sempre un posto e qualcuno con cui brindare.</p>
+        <div class="about__badges">
+          <div class="badge">
+            <span class="badge__n">2018</span>
+            <span class="badge__l">Anno di apertura</span>
+          </div>
+          <div class="badge">
+            <span class="badge__n">8+</span>
+            <span class="badge__l">Spine alla spina</span>
+          </div>
+          <div class="badge">
+            <span class="badge__n">★ 4.8</span>
+            <span class="badge__l">Su Google Maps</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEERS -->
+  <section class="beers" id="beers">
+    <div class="beers__header container">
+      <span class="section__label section__label--light">Alla spina</span>
+      <h2 class="h2--light">Le nostre <em>birre</em>.</h2>
+      <p class="p--light">Selezione artigianale che ruota ogni settimana. Chiedi al bancone cosa c'è oggi — non ti deludiamo mai.</p>
+    </div>
+    <div class="beers__grid container">
+      <div class="beer__card beer__card--featured">
+        <div class="beer__top">
+          <span class="beer__style">Tripel Trappista</span>
+          <span class="beer__abv">8.5%</span>
+        </div>
+        <h3>Tre Fontane</h3>
+        <p>La rarissima birra Trappista al eucalipto dell'Abbazia delle Tre Fontane di Roma. Una sola cassa a settimana — quando finisce, finisce.</p>
+        <div class="beer__bottom">
+          <span class="beer__price">CHF 9 / 33cl</span>
+          <span class="beer__badge">Speciale</span>
+        </div>
+      </div>
+      <div class="beer__card">
+        <div class="beer__top">
+          <span class="beer__style">IPA</span>
+          <span class="beer__abv">6.2%</span>
+        </div>
+        <h3>Alpe Amara</h3>
+        <p>Luppolo alpino, note di resina e pompelmo. Amara al punto giusto.</p>
+        <div class="beer__bottom">
+          <span class="beer__price">CHF 8 / 33cl</span>
+        </div>
+      </div>
+      <div class="beer__card">
+        <div class="beer__top">
+          <span class="beer__style">Weizen</span>
+          <span class="beer__abv">5.4%</span>
+        </div>
+        <h3>Lago Chiaro</h3>
+        <p>Fresca, fruttata, con un finale di banana e chiodi di garofano. Perfetta d'estate.</p>
+        <div class="beer__bottom">
+          <span class="beer__price">CHF 7 / 33cl</span>
+        </div>
+      </div>
+      <div class="beer__card">
+        <div class="beer__top">
+          <span class="beer__style">Stout</span>
+          <span class="beer__abv">7.0%</span>
+        </div>
+        <h3>Notte Nera</h3>
+        <p>Scura e vellutata, con note di cioccolato fondente e caffè. Per le serate serie.</p>
+        <div class="beer__bottom">
+          <span class="beer__price">CHF 8 / 33cl</span>
+        </div>
+      </div>
+      <div class="beer__card">
+        <div class="beer__top">
+          <span class="beer__style">Lager</span>
+          <span class="beer__abv">4.8%</span>
+        </div>
+        <h3>Ticino Blond</h3>
+        <p>La nostra house lager. Pulita, secca, dissetante. La risposta giusta a tutto.</p>
+        <div class="beer__bottom">
+          <span class="beer__price">CHF 6 / 33cl</span>
+          <span class="beer__badge">House</span>
+        </div>
+      </div>
+      <div class="beer__card beer__card--cta">
+        <div class="beer__cta-inner">
+          <span>🍺</span>
+          <p>Vuoi assaggiare la Tre Fontane? Vieni al bancone e ti offriamo un taster gratis.</p>
+          <a href="#location" class="btn btn--amber">Vieni a trovarci</a>
+        </div>
+      </div>
+    </div>
+    <p class="beers__note container">La selezione alla spina cambia ogni settimana · Chiedi sempre le novità al bancone</p>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <span class="section__label">Da mangiare &amp; bere</span>
+      <h2>Sempre <em>qualcosa di buono</em>.</h2>
+
+      <div class="menu__cols">
+        <div class="menu__col">
+          <h3 class="menu__col-title">Cocktail</h3>
+          <div class="menu__list">
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Lago d'Oro</strong>
+                <span>Tequila · Passion fruit · Lime · Sale affumicato</span>
+              </div>
+              <span class="mitem__price">CHF 18</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Negroni della Casa</strong>
+                <span>Gin artigianale · Campari · Vermouth rosso</span>
+              </div>
+              <span class="mitem__price">CHF 17</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Spritz Mamitas</strong>
+                <span>Aperol · Prosecco · Soda · Olive</span>
+              </div>
+              <span class="mitem__price">CHF 14</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Old Fashioned</strong>
+                <span>Bourbon · Angostura · Zucchero di canna</span>
+              </div>
+              <span class="mitem__price">CHF 17</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Paloma Dorata</strong>
+                <span>Tequila · Pompelmo · Miele · Sale marino</span>
+              </div>
+              <span class="mitem__price">CHF 16</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu__divider"></div>
+
+        <div class="menu__col">
+          <h3 class="menu__col-title">Da sgranocchiare</h3>
+          <div class="menu__list">
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Tagliere Ticinese</strong>
+                <span>Salumi &amp; formaggi locali, pane, miele di castagno</span>
+              </div>
+              <span class="mitem__price">CHF 22</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Bruschette al Tartufo</strong>
+                <span>Pane tostato, burrata, tartufo nero, olio EVO</span>
+              </div>
+              <span class="mitem__price">CHF 14</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Olive Marinate</strong>
+                <span>Mix di olive, arancio, rosmarino, peperoncino</span>
+              </div>
+              <span class="mitem__price">CHF 8</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Chips di Parmigiano</strong>
+                <span>Cialda croccante Parmigiano 36 mesi, dip al pepe rosa</span>
+              </div>
+              <span class="mitem__price">CHF 10</span>
+            </div>
+            <div class="mitem">
+              <div class="mitem__info">
+                <strong>Burrata &amp; Datterini</strong>
+                <span>Burrata pugliese, pomodorini, pesto di basilico</span>
+              </div>
+              <span class="mitem__price">CHF 16</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <span class="section__label">Cosa dicono</span>
+      <h2>Parole di <em>clienti veri</em>.</h2>
+    </div>
+    <div class="reviews__track-wrap">
+      <div class="reviews__track">
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Il posto migliore di Lugano per una birra. Personale fantastico, selezione enorme. Ogni volta che ci vado trovo qualcosa di nuovo alla spina."</p>
+          <span class="review__author">— Marco T., Lugano</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"La Tre Fontane è una esperienza unica. Non avevo mai assaggiato una birra così. E il taster gratuito è stato il tocco perfetto per convincermi."</p>
+          <span class="review__author">— Sara M., Milano</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Atmosfera autentica, niente di artificioso. Si sente che chi gestisce questo posto lo fa davvero con passione. Ci torneremo sicuramente."</p>
+          <span class="review__author">— Luca &amp; Giorgia, Bellinzona</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Dopo due anni di serate da Mamitas posso dirlo con certezza: è il mio bar di riferimento. Il cocktail Lago d'Oro è impeccabile ogni volta."</p>
+          <span class="review__author">— Andrea B., Lugano</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Ero di passaggio a Lugano per lavoro e sono capitato qui per caso. Sono rimasto tre ore. La terrazza sul lago al tramonto è qualcosa di speciale."</p>
+          <span class="review__author">— Thomas K., Zurigo</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Non è solo un bar — è un posto dove ti senti parte di una comunità. La musica live del giovedì è il modo perfetto per iniziare il weekend."</p>
+          <span class="review__author">— Chiara V., Lugano</span>
+        </div>
+        <!-- duplicate for seamless loop -->
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Il posto migliore di Lugano per una birra. Personale fantastico, selezione enorme. Ogni volta che ci vado trovo qualcosa di nuovo alla spina."</p>
+          <span class="review__author">— Marco T., Lugano</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"La Tre Fontane è una esperienza unica. Non avevo mai assaggiato una birra così. E il taster gratuito è stato il tocco perfetto per convincermi."</p>
+          <span class="review__author">— Sara M., Milano</span>
+        </div>
+        <div class="review__card">
+          <div class="review__stars">★★★★★</div>
+          <p>"Atmosfera autentica, niente di artificioso. Si sente che chi gestisce questo posto lo fa davvero con passione. Ci torneremo sicuramente."</p>
+          <span class="review__author">— Luca &amp; Giorgia, Bellinzona</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="container gallery__head">
+      <span class="section__label">Fotografie</span>
+      <h2>Il posto, <em>dal vivo</em>.</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gitem gitem--tall">
+        <div class="gitem__img gitem__img--1"></div>
+        <span class="gitem__label">La Terrazza</span>
+      </div>
+      <div class="gitem">
+        <div class="gitem__img gitem__img--2"></div>
+        <span class="gitem__label">Il Bancone</span>
+      </div>
+      <div class="gitem">
+        <div class="gitem__img gitem__img--3"></div>
+        <span class="gitem__label">Le Spine</span>
+      </div>
+      <div class="gitem gitem--wide">
+        <div class="gitem__img gitem__img--4"></div>
+        <span class="gitem__label">Serate &amp; Live Music</span>
+      </div>
+      <div class="gitem">
+        <div class="gitem__img gitem__img--5"></div>
+        <span class="gitem__label">Il Salotto</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="location" id="location">
+    <div class="container location__grid">
+      <div class="location__info">
+        <span class="section__label section__label--light">Vieni a trovarci</span>
+        <h2 class="h2--light">Siamo nel cuore<br />di <em>Lugano</em>.</h2>
+        <p class="p--light">A due passi dal lago, in una delle strade più belle del centro storico. Trovi parcheggio a 200 metri e siamo a 5 minuti a piedi dalla stazione.</p>
+
+        <ul class="location__list">
+          <li>
+            <span class="loc__icon">◎</span>
+            <div>
+              <strong>Via Nassa 14</strong>
+              <span>6900 Lugano, Svizzera</span>
+            </div>
+          </li>
+          <li>
+            <span class="loc__icon">◷</span>
+            <div>
+              <strong>Orari</strong>
+              <span>Lun–Mer: 17:00 – 01:00</span>
+              <span>Gio–Ven: 17:00 – 02:00</span>
+              <span>Sab: 15:00 – 02:00</span>
+              <span>Dom: 15:00 – 24:00</span>
+            </div>
+          </li>
+          <li>
+            <span class="loc__icon">◌</span>
+            <div>
+              <strong>Telefono &amp; Email</strong>
+              <span>+41 91 000 00 00</span>
+              <span>info@mamitasbar.ch</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="location__socials">
+          <a href="#" class="loc__social">Instagram ↗</a>
+          <a href="#" class="loc__social">Facebook ↗</a>
+          <a href="#" class="loc__social">Google Maps ↗</a>
+        </div>
+      </div>
+
+      <div class="location__map">
+        <div class="map__visual">
+          <div class="map__lines"></div>
+          <div class="map__center">
+            <div class="map__pulse"></div>
+            <div class="map__pin">📍</div>
+            <div class="map__name">Mamitas Pub</div>
+            <div class="map__addr">Via Nassa 14</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Mamitas</span>
+        <span class="footer__sub">Pub &amp; Bar · Lugano · Dal 2018</span>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">Il Pub</a>
+        <a href="#beers">Birre</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Recensioni</a>
+        <a href="#location">Dove siamo</a>
+      </nav>
+      <div class="footer__legal">
+        <span>&copy; 2025 Mamitas Bar · Via Nassa 14, 6900 Lugano</span>
+        <span>Bevi responsabilmente · Vietato ai minori di 18 anni</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
